@@ -1,0 +1,431 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =============================== */
+/* ========     HEADER    ======== */
+/* =============================== */
+
+/* ========     aviso     ======== */
+
+.aviso {
+  padding: 10px;
+  background: #f2f2f2;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* ========    cabecera   ======== */
+
+.cabecera {
+  background-color: #ddd;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  height: 90px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.logo img {
+  width: 250px;
+}
+
+form.buscador {
+  flex-grow: 1;
+}
+
+form.buscador label {
+  display: none;
+}
+
+form.buscador input {
+  padding: 10px;
+  border: 0;
+  width: 60%;
+  min-width: 200px;
+}
+
+form.buscador button {
+  position: relative;
+  left: -30px;
+  height: 40px;
+  margin: 0;
+  border: 0;
+  background-color: transparent;
+}
+
+.accesos a {
+  padding-left: 40px;
+}
+
+/* ========    navegacion   ======== */
+
+nav {
+  padding: 10px;
+  background-color: black;
+}
+
+nav .enlaces-nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav .enlaces-nav a {
+  color: white;
+  text-transform: uppercase;
+}
+
+/* =============================== */
+/* ========      MAIN     ======== */
+/* =============================== */
+
+main .contenedor {
+  padding: 20px 40px;
+  background-color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ========   promocion   ======== */
+
+.promocion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 10px;
+  background-color: #ddd;
+}
+
+.promocion div span {
+  display: block;
+  color: red;
+  font-size: small;
+}
+
+.promocion .codigo {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.boton-rojo {
+  background-color: red;
+  color: white;
+  text-transform: uppercase;
+  font-size: small;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 10px 20px;
+}
+
+/* ========   principal   ======== */
+
+.principal {
+  position: relative;
+}
+
+.principal picture img {
+  width: 100%;
+  height: 100%;
+}
+
+.principal picture {
+  display: block;
+  height: 450px;
+}
+
+.principal-texto {
+  width: 350px;
+  height: 350px;
+}
+
+.principal-texto img {
+  width: 100px;
+}
+
+.principal-texto {
+  text-transform: uppercase;
+  color: white;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+}
+
+.boton-claro {
+  border: 1px solid white;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+/* ========    campanas   ======== */
+
+.campanas {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.campana {
+  position: relative;
+  flex-grow: 1;
+  height: 240px;
+  color: white;
+  background-repeat: no-repeat;
+  background-position: center center;
+  padding: 20px;
+}
+
+.campana h2 {
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.campana .boton-claro {
+  position: absolute;
+  bottom: 40px;
+}
+
+.campana-saucony {
+  background-image: url("../imgs/NOVEDADES RUNNING.jpg");
+  background-size: cover;
+}
+.campana-nike {
+  background-image: url("../imgs/RUNNING.jpg");
+  background-size: cover;
+}
+.campana-met {
+  background-image: url("../imgs/CICLISMO.jpg");
+  background-size: cover;
+}
+
+/* ========     marcas    ======== */
+
+.marcas {
+  display: flex;
+  justify-content: space-between;
+}
+
+.marcas img {
+  width: 10%;
+}
+
+/* ========    running    ======== */
+
+#running .productos {
+  display: flex;
+  justify-content: space-between;
+}
+
+#running .productos .producto {
+  width: 24%;
+}
+
+#running .productos img {
+  display: block;
+  width: 100%;
+}
+
+#running .productos .producto p strong {
+  color: red;
+}
+
+/* ========   categorias  ======== */
+
+.categorias {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* ========    novedades  ======== */
+
+.novedades {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* =======  tarjeta-imagen ======= */
+
+.tarjeta-imagen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.tarjeta-imagen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tarjeta-imagen img+* {
+  position: absolute;
+  color: white;
+  text-align: center;
+}
+
+.tarjeta-imagen img+* > :not(p) {
+  text-transform: uppercase;
+}
+
+.tarjeta-imagen span {
+  border: 1px solid white;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+/* ========    ciclismo   ======== */
+/* ========    natacion   ======== */
+/* ========   nutricion   ======== */
+
+.destacado {
+  display: flex;
+  justify-content: space-between;
+  height: 220px;
+}
+
+.destacado > * {
+  display: block;
+  width: 50%;
+}
+
+.destacado div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px;
+  background-color: #ddd;
+}
+
+.destacado div h2 {
+  margin: 0 0 20px;
+  text-transform: uppercase;
+}
+
+.destacado div a {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;  
+  text-transform: uppercase;
+}
+
+/* ===    seccion-productos    === */
+
+.seccion-productos .productos {
+  display: flex;
+  justify-content: space-between;
+}
+
+.seccion-productos .productos .producto {
+  display: flex;
+  flex-direction: column;
+  width: 24%;
+}
+
+.seccion-productos .productos .producto img {
+  display: block;
+  width: 100%;
+}
+
+.seccion-productos .productos .producto h3 {
+  font-size: small;
+  margin-bottom: 0;
+}
+
+.seccion-productos .productos .producto strong {
+  color: red;
+}
+
+/* ========     marcas    ======== */
+
+#marcas {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  height: 600px;
+}
+
+#marcas > * {
+  width: 50%;
+}
+
+.marcas-columna {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marcas-columna img {
+  display: block;
+  height: 290px;
+}
+
+.marcas-fila {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+/* ========  metodos-pago ======== */
+
+.metodos-pago {
+  width: 60%;
+  margin: auto;
+}
+
+/* =============================== */
+/* ========     FOOTER    ======== */
+/* =============================== */
+
+/* ========   newsletter  ======== */
+
+.newsletter {
+  background-color: red;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  color: white;
+}
+
+/* ========       pie     ======== */
+
+.pie {
+  background-color: #ddd;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pie div {
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
